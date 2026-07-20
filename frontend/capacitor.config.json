@@ -1,0 +1,9 @@
+{
+  "appId": "com.RestoBKO.app",
+  "appName": "Resto-BKO",
+  "webDir": "dist",
+  "server": {
+    "url": "http://172.20.10.13:5173",
+    "cleartext": true
+  }
+}
